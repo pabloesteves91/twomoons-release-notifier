@@ -3301,6 +3301,7 @@
     "https://www.twomoons.ch/magic-the-gathering-secrets-of-strixhaven-commander-deck-quandrix-unlimited-deutsch-simic-green-blue",
     "https://www.twomoons.ch/magic-the-gathering-secrets-of-strixhaven-commander-deck-quandrix-unlimited-englisch-simic-green-blue",
     "https://www.twomoons.ch/magic-the-gathering-secrets-of-strixhaven-commander-deck-silverquill-influence-deutsch-orzhov-black-white",
+    "https://www.twomoons.ch/magic-the-gathering-star-trek-beam-me-up-bundle-gift-bundle-englisch",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-bundle-play-englisch",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-commander-play-deutsch-jeskai-blue-red-white",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-commander-play-englisch-jeskai-blue-red-white",
@@ -6730,7 +6731,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-11-30T11:40:13Z",
+  "last_run": "2026-12-01T02:13:23Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-topps-universe-wwe-hobby-box",
@@ -6878,6 +6879,7 @@
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-booster-japanisch",
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-futuristic-box-futuristic-box-japanisch",
     "https://www.twomoons.ch/magearna",
+    "https://www.twomoons.ch/magic-the-gathering-star-trek-beam-me-up-bundle-gift-bundle-englisch",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-bundle-play-englisch",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-commander-play-deutsch-jeskai-blue-red-white",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-commander-play-englisch-jeskai-blue-red-white",
@@ -7098,6 +7100,20 @@
       "name": "Brack Super League 2026/2027 Series 1",
       "price": "CHF 89.90"
     },
+    "https://www.twomoons.ch/magic-the-gathering-star-trek-beam-me-up-bundle-gift-bundle-englisch": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "60fdb58439542dbf",
+      "first_seen": "2026-12-01T02:13:22Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-01T02:13:22Z",
+      "message_id": "1577145533275836498",
+      "name": "Magic: The Gathering Star Trek Beam Me Up Bundle",
+      "price": "CHF 99.90"
+    },
     "https://www.twomoons.ch/magnificent-maestros-tuck-box-englisch": {
       "badges": [
         "Neu"
@@ -7206,18 +7222,6 @@
       "last_checked": "2026-11-24T21:15:17Z",
       "message_id": "1574896203752284262",
       "name": "Star Wars: Unlimited - Icons 2027",
-      "price": "CHF 39.90"
-    },
-    "https://www.twomoons.ch/topps-bundesliga-2026-27-flagship-value-box": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "54327b2878870f35",
-      "first_seen": "2026-11-12T19:57:38Z",
-      "languages": [],
-      "last_checked": "2026-11-12T19:57:38Z",
-      "message_id": "1570528007913873421",
-      "name": "Topps Bundesliga 2026-27 Flagship",
       "price": "CHF 39.90"
     },
     "https://www.twomoons.ch/ultimate-guard-arkhive-400-xenoskin-magic-the-gathering-star-trek-shuttlecraft-galileo-star-trek-shuttlecraft-galileo": {
