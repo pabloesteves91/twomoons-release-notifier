@@ -2439,6 +2439,7 @@
     "https://www.twomoons.ch/ghost-pikachu",
     "https://www.twomoons.ch/giant-plush-calcifer-howl-s-moving-castle",
     "https://www.twomoons.ch/giant-plush-heen-howl-s-moving-castle",
+    "https://www.twomoons.ch/gift-of-the-rift-bundle",
     "https://www.twomoons.ch/gigaprize-premier",
     "https://www.twomoons.ch/giratina-giratina",
     "https://www.twomoons.ch/glaceon-glaziola",
@@ -3243,6 +3244,7 @@
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-1.-generation-japanisch",
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-booster-box-japanisch",
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-booster-japanisch",
+    "https://www.twomoons.ch/m7-aura-seeker",
     "https://www.twomoons.ch/machamp-machomei",
     "https://www.twomoons.ch/machi-koro-2-englisch",
     "https://www.twomoons.ch/machi-koro-deutsch",
@@ -6731,7 +6733,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-02T16:10:47Z",
+  "last_run": "2026-12-03T18:13:50Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-topps-universe-wwe-hobby-box",
@@ -6846,6 +6848,7 @@
     "https://www.twomoons.ch/garchomp-knakrack",
     "https://www.twomoons.ch/gengar",
     "https://www.twomoons.ch/ghost-pikachu",
+    "https://www.twomoons.ch/gift-of-the-rift-bundle",
     "https://www.twomoons.ch/gliscor-skorgro",
     "https://www.twomoons.ch/glumanda",
     "https://www.twomoons.ch/gonbe",
@@ -6878,6 +6881,7 @@
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-booster-box-japanisch",
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-booster-japanisch",
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-futuristic-box-futuristic-box-japanisch",
+    "https://www.twomoons.ch/m7-aura-seeker",
     "https://www.twomoons.ch/magearna",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-beam-me-up-bundle-gift-bundle-englisch",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-bundle-play-englisch",
@@ -6917,6 +6921,7 @@
     "https://www.twomoons.ch/one-piece-card-game-japanese-3rd-anniversary-set-japanisch",
     "https://www.twomoons.ch/one-piece-card-game-premium-card-collection-live-action-edition-vol.-2-englisch-strawhat-crew",
     "https://www.twomoons.ch/one-piece-heroines-gift-collection-gc2026-englisch",
+    "https://www.twomoons.ch/onepiece-illustration-box",
     "https://www.twomoons.ch/op17-booster-box-booster-box-japanisch",
     "https://www.twomoons.ch/op17-the-worlds-strongest-warriors-case-japanisch",
     "https://www.twomoons.ch/op18-the-dominance-of-god",
@@ -6937,8 +6942,11 @@
     "https://www.twomoons.ch/pokemon-deck-crafter-s-collection-2026-deutsch",
     "https://www.twomoons.ch/pokemon-gem-pack",
     "https://www.twomoons.ch/pokemon-go-pikachu-professor",
+    "https://www.twomoons.ch/pokemon-japanese-special-deck-set",
+    "https://www.twomoons.ch/pokemon-jwya-re-ment-kollektion",
     "https://www.twomoons.ch/pokemon-kartenillustrations-figurensammlung",
     "https://www.twomoons.ch/pokemon-mew-mythical-legendary-foil-playmat-bubble-mew",
+    "https://www.twomoons.ch/pokemon-sleep-figurensammlung",
     "https://www.twomoons.ch/pokemon-sleeves",
     "https://www.twomoons.ch/pokemon-tokyo-stationmaster-plush-toy-pikachu",
     "https://www.twomoons.ch/popplio-robball",
@@ -7052,6 +7060,8 @@
     "https://www.twomoons.ch/vikavolt-donarion",
     "https://www.twomoons.ch/virizion-viridium",
     "https://www.twomoons.ch/vivillon",
+    "https://www.twomoons.ch/warhammer-age-of-sigmar-gloomspite-gitz-moonclan-stabbas",
+    "https://www.twomoons.ch/warhammer-age-of-sigmar-gloomspite-gitz-squig-herd",
     "https://www.twomoons.ch/weedle-hornliu",
     "https://www.twomoons.ch/yanmega-yanmega",
     "https://www.twomoons.ch/yu-gi-oh-beyond-the-brave-display-booster-box-deutsch",
@@ -7075,20 +7085,6 @@
       "name": "30th Celebration Mew Figure Collection",
       "price": "CHF 59.90"
     },
-    "https://www.twomoons.ch/armory-deck-dr.-mortimer-englisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "b8aa9a698f685a7b",
-      "first_seen": "2026-11-13T22:40:17Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-11-13T22:40:17Z",
-      "message_id": "1570931312477343898",
-      "name": "Armory Deck Dr. Mortimer",
-      "price": "CHF 34.90"
-    },
     "https://www.twomoons.ch/brack-super-league-2026-2027-series-1-hobby-box": {
       "badges": [
         "Neu"
@@ -7100,6 +7096,30 @@
       "message_id": "1573445169762668715",
       "name": "Brack Super League 2026/2027 Series 1",
       "price": "CHF 89.90"
+    },
+    "https://www.twomoons.ch/gift-of-the-rift-bundle": {
+      "badges": [],
+      "digest": "74b3c52ed41f7b9d",
+      "first_seen": "2026-12-03T18:13:39Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-03T18:13:39Z",
+      "message_id": "1578111985352966296",
+      "name": "Gift of the Rift Bundle",
+      "price": "CHF 129.90"
+    },
+    "https://www.twomoons.ch/m7-aura-seeker": {
+      "badges": [],
+      "digest": "467e0bb56f235675",
+      "first_seen": "2026-12-03T18:13:46Z",
+      "languages": [
+        "Japanisch"
+      ],
+      "last_checked": "2026-12-03T18:13:46Z",
+      "message_id": "1578112014943781120",
+      "name": "M7 Aura Seeker Booster Box",
+      "price": "CHF 59.90"
     },
     "https://www.twomoons.ch/magic-the-gathering-star-trek-beam-me-up-bundle-gift-bundle-englisch": {
       "badges": [
@@ -7114,20 +7134,6 @@
       "message_id": "1577145533275836498",
       "name": "Magic: The Gathering Star Trek Beam Me Up Bundle",
       "price": "CHF 99.90"
-    },
-    "https://www.twomoons.ch/magnificent-maestros-tuck-box-englisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "0188f7df0f4a78a0",
-      "first_seen": "2026-11-16T22:07:44Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-11-16T22:07:44Z",
-      "message_id": "1572010296837406732",
-      "name": "Magnificent Maestros",
-      "price": "CHF 34.90"
     },
     "https://www.twomoons.ch/me06-delta-reign-etb-englisch": {
       "badges": [
