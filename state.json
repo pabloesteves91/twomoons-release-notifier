@@ -3970,6 +3970,8 @@
     "https://www.twomoons.ch/op17-the-worlds-strongest-warriors-booster-display-booster-box-englisch",
     "https://www.twomoons.ch/op17-the-worlds-strongest-warriors-case-japanisch",
     "https://www.twomoons.ch/op18-the-dominance-of-god",
+    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-englisch",
+    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-japanisch",
     "https://www.twomoons.ch/opalised-block-cushion-jiji-silhouette-kiki-s-delivery-service",
     "https://www.twomoons.ch/opalised-block-cushion-soot-sprite-silhouette-my-neighbor-totoro",
     "https://www.twomoons.ch/opalised-block-cushion-totoro-silhouette-my-neighbor-totoro",
@@ -6733,7 +6735,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-04T09:43:06Z",
+  "last_run": "2026-12-04T19:08:05Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-topps-universe-wwe-hobby-box",
@@ -6926,6 +6928,8 @@
     "https://www.twomoons.ch/op17-booster-box-booster-box-japanisch",
     "https://www.twomoons.ch/op17-the-worlds-strongest-warriors-case-japanisch",
     "https://www.twomoons.ch/op18-the-dominance-of-god",
+    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-englisch",
+    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-japanisch",
     "https://www.twomoons.ch/oricorio-choreogel",
     "https://www.twomoons.ch/ottaro",
     "https://www.twomoons.ch/pachirisu-pachirisu",
@@ -7013,10 +7017,13 @@
     "https://www.twomoons.ch/topps-chrome-formula-one-2026-value-box",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-arsenal",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-chelsea",
+    "https://www.twomoons.ch/topps-collector-tin-2026-2027-fc-barcelona",
+    "https://www.twomoons.ch/topps-collector-tin-2026-2027-fc-bayern-muenchen",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-liverpool",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-manchester-city",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-manchester-united",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-psg",
+    "https://www.twomoons.ch/topps-collector-tin-2026-2027-real-madrid",
     "https://www.twomoons.ch/topps-disney-mint-2026-hobby-box",
     "https://www.twomoons.ch/topps-flagship-basketball-2026-2027-hanger-box",
     "https://www.twomoons.ch/topps-flagship-basketball-2026-2027-hobby-box",
@@ -7206,6 +7213,34 @@
       "name": "OP18 The Dominance of God",
       "price": "CHF 159.90"
     },
+    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-englisch": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "8be8a05bc62cf682",
+      "first_seen": "2026-12-04T19:08:01Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-04T19:08:01Z",
+      "message_id": "1578488057609457674",
+      "name": "OP18 The Dominance of God",
+      "price": "CHF 159.90"
+    },
+    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-japanisch": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "ddd2723fc07ac771",
+      "first_seen": "2026-12-04T19:07:56Z",
+      "languages": [
+        "Japanisch"
+      ],
+      "last_checked": "2026-12-04T19:07:56Z",
+      "message_id": "1578488024931639480",
+      "name": "OP18 The Dominance of God",
+      "price": "CHF 79.90"
+    },
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-hobby-box": {
       "badges": [
         "Neu"
@@ -7244,18 +7279,6 @@
       "name": "Ultimate Guard Arkhive 400+ Xenoskin Magic: The Gathering | Star Trek - Shuttlecraft Galileo",
       "price": "CHF 39.90"
     },
-    "https://www.twomoons.ch/ultimate-guard-boulder-100-magic-the-gathering-star-trek-we-are-the-borg-we-are-the-borg": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "05627aac638d6d3f",
-      "first_seen": "2026-11-18T14:03:50Z",
-      "languages": [],
-      "last_checked": "2026-11-18T14:03:50Z",
-      "message_id": "1572613233221697649",
-      "name": "Ultimate Guard Boulder 100+ Magic: The Gathering | Star Trek - We are the Borg",
-      "price": "CHF 14.90"
-    },
     "https://www.twomoons.ch/ultimate-guard-omnihive-500-xenoskin-magic-the-gathering-star-trek-enterprise-magelan-enterprise-magelan": {
       "badges": [
         "Neu"
@@ -7278,18 +7301,6 @@
       "last_checked": "2026-11-18T21:59:07Z",
       "message_id": "1572732901689266257",
       "name": "Ultimate Guard Play-Mat Magic: The Gathering | Star Trek - Locutus of Borg",
-      "price": "CHF 19.90"
-    },
-    "https://www.twomoons.ch/ultimate-guard-play-mat-magic-the-gathering-star-trek-u.s.s.-enterprise-free-spirit-u.s.s.-enterprise-free-spirit": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "7af5f14476093569",
-      "first_seen": "2026-11-18T14:03:54Z",
-      "languages": [],
-      "last_checked": "2026-11-18T14:03:54Z",
-      "message_id": "1572613315824328725",
-      "name": "Ultimate Guard Play-Mat Magic: The Gathering | Star Trek - U.S.S. Enterprise, Free Spirit",
       "price": "CHF 19.90"
     },
     "https://www.twomoons.ch/ultimate-guard-sidewinder-100-xenoskin-magic-the-gathering-star-trek-borg-cube-borg-cube": {
