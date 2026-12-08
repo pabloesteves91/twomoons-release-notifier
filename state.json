@@ -4994,6 +4994,7 @@
     "https://www.twomoons.ch/sport/tennis",
     "https://www.twomoons.ch/sport/ufc",
     "https://www.twomoons.ch/sport/wwe-wrestling",
+    "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-blaster-box",
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-hobby-box",
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-27-duel-booster-box",
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-27-duel-retail-box",
@@ -6736,7 +6737,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-08T02:05:01Z",
+  "last_run": "2026-12-08T13:17:06Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-topps-universe-wwe-hobby-box",
@@ -6868,6 +6869,7 @@
     "https://www.twomoons.ch/iksbat",
     "https://www.twomoons.ch/inkay-iscalar",
     "https://www.twomoons.ch/jigglypuff-pummeluff",
+    "https://www.twomoons.ch/kayou-kpop-demon-hunters-sammelkarten-booster-box",
     "https://www.twomoons.ch/klingplim",
     "https://www.twomoons.ch/lamatama-elektronische-sammelfiguren-6-cm",
     "https://www.twomoons.ch/larvitar",
@@ -6984,6 +6986,7 @@
     "https://www.twomoons.ch/sonny-angel-birthday-gift-bear",
     "https://www.twomoons.ch/sonny-angel-flower-series",
     "https://www.twomoons.ch/sonny-angel-vegetable-series",
+    "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-blaster-box",
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-hobby-box",
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-27-duel-booster-box",
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-27-duel-retail-box",
@@ -7243,6 +7246,18 @@
       "name": "OP18 The Dominance of God",
       "price": "CHF 79.90"
     },
+    "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-blaster-box": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "5bd6ec03f118e9c3",
+      "first_seen": "2026-12-08T13:17:04Z",
+      "languages": [],
+      "last_checked": "2026-12-08T13:17:04Z",
+      "message_id": "1579849267743555695",
+      "name": "Sportzoo Brack Super League 2026/2027 Series 1",
+      "price": "CHF 44.90"
+    },
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-hobby-box": {
       "badges": [
         "Neu"
@@ -7292,18 +7307,6 @@
       "message_id": "1572732925844131935",
       "name": "Ultimate Guard Omnihive 500+ Xenoskin Magic: The Gathering | Star Trek - Enterprise & Magelan",
       "price": "CHF 59.90"
-    },
-    "https://www.twomoons.ch/ultimate-guard-play-mat-magic-the-gathering-star-trek-locutus-of-borg-locutus-of-borg": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "2aa2b937230de020",
-      "first_seen": "2026-11-18T21:59:07Z",
-      "languages": [],
-      "last_checked": "2026-11-18T21:59:07Z",
-      "message_id": "1572732901689266257",
-      "name": "Ultimate Guard Play-Mat Magic: The Gathering | Star Trek - Locutus of Borg",
-      "price": "CHF 19.90"
     },
     "https://www.twomoons.ch/yu-gi-oh-display-booster-box-deutsch": {
       "badges": [
