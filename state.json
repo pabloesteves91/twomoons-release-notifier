@@ -6644,6 +6644,10 @@
     "https://www.twomoons.ch/xv-88-12ml-xv-88",
     "https://www.twomoons.ch/yakul-plush-princess-mononoke",
     "https://www.twomoons.ch/yamato-starter-deck-st-09-en",
+    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-deutsch",
+    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-englisch",
+    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-deutsch",
+    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-englisch",
     "https://www.twomoons.ch/yokohama-duel-deutsch",
     "https://www.twomoons.ch/yokohama-duel-englisch",
     "https://www.twomoons.ch/yokohama-englisch",
@@ -6738,7 +6742,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-09T00:10:39Z",
+  "last_run": "2026-12-09T11:30:08Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -7021,6 +7025,7 @@
     "https://www.twomoons.ch/topps-chrome-football-2026-hobby-box",
     "https://www.twomoons.ch/topps-chrome-football-2026-jumbo-box",
     "https://www.twomoons.ch/topps-chrome-formula-one-2026-value-box",
+    "https://www.twomoons.ch/topps-chrome-updates-baseball-2026",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-arsenal",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-chelsea",
     "https://www.twomoons.ch/topps-collector-tin-2026-2027-fc-barcelona",
@@ -7080,6 +7085,10 @@
     "https://www.twomoons.ch/warhammer-age-of-sigmar-gloomspite-gitz-squig-herd",
     "https://www.twomoons.ch/weedle-hornliu",
     "https://www.twomoons.ch/yanmega-yanmega",
+    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-deutsch",
+    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-englisch",
+    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-deutsch",
+    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-englisch",
     "https://www.twomoons.ch/yu-gi-oh-beyond-the-brave-display-booster-box-deutsch",
     "https://www.twomoons.ch/yu-gi-oh-beyond-the-brave-display-booster-box-englisch",
     "https://www.twomoons.ch/yu-gi-oh-display-booster-box-deutsch",
@@ -7088,32 +7097,6 @@
     "https://www.twomoons.ch/zeitloses-abenteuer-johto-schluesselanhaenger-johto"
   ],
   "products": {
-    "https://www.twomoons.ch/30th-celebration-mew-figure-collection-mew-figure-collection-franzoesisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "246057b6610c0b53",
-      "first_seen": "2026-11-20T21:09:13Z",
-      "languages": [
-        "Französisch"
-      ],
-      "last_checked": "2026-11-20T21:09:13Z",
-      "message_id": "1573445100774625351",
-      "name": "30th Celebration Mew Figure Collection",
-      "price": "CHF 59.90"
-    },
-    "https://www.twomoons.ch/brack-super-league-2026-2027-series-1-hobby-box": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "5ef817abd9b5eab8",
-      "first_seen": "2026-11-20T21:09:24Z",
-      "languages": [],
-      "last_checked": "2026-11-20T21:09:24Z",
-      "message_id": "1573445169762668715",
-      "name": "Brack Super League 2026/2027 Series 1",
-      "price": "CHF 89.90"
-    },
     "https://www.twomoons.ch/gift-of-the-rift-bundle": {
       "badges": [],
       "digest": "74b3c52ed41f7b9d",
@@ -7165,20 +7148,6 @@
       "message_id": "1574407051000549507",
       "name": "ME06 Delta Reign",
       "price": "CHF 79.90"
-    },
-    "https://www.twomoons.ch/mega-forces-ex-tin-mega-zeraora-englisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "664af417a9e6e4cd",
-      "first_seen": "2026-11-20T21:09:18Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-11-20T21:09:18Z",
-      "message_id": "1573445146253463707",
-      "name": "Mega-Forces ex Tin",
-      "price": "CHF 29.90"
     },
     "https://www.twomoons.ch/mega-greninja-ex-league-battle-deck-englisch": {
       "badges": [
@@ -7300,17 +7269,65 @@
       "name": "Topps Midnight Football 2026 Hobby Box",
       "price": "CHF 599.90"
     },
-    "https://www.twomoons.ch/ultimate-guard-arkhive-400-xenoskin-magic-the-gathering-star-trek-shuttlecraft-galileo-star-trek-shuttlecraft-galileo": {
+    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-deutsch": {
       "badges": [
-        "Neu"
+        "Neu",
+        "Vorbestellung"
       ],
-      "digest": "ca01871ded3f53ab",
-      "first_seen": "2026-11-19T13:14:17Z",
-      "languages": [],
-      "last_checked": "2026-11-19T13:14:17Z",
-      "message_id": "1572963216953311436",
-      "name": "Ultimate Guard Arkhive 400+ Xenoskin Magic: The Gathering | Star Trek - Shuttlecraft Galileo",
-      "price": "CHF 39.90"
+      "digest": "22ec316ac44abb1f",
+      "first_seen": "2026-12-09T11:29:45Z",
+      "languages": [
+        "Deutsch"
+      ],
+      "last_checked": "2026-12-09T11:29:45Z",
+      "message_id": "1580184650335129641",
+      "name": "YGO - Seto Kaiba Structure Deck",
+      "price": "CHF 16.90"
+    },
+    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-englisch": {
+      "badges": [
+        "Neu",
+        "Vorbestellung"
+      ],
+      "digest": "9db1a24325383a85",
+      "first_seen": "2026-12-09T11:29:55Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-09T11:29:55Z",
+      "message_id": "1580184710800347200",
+      "name": "YGO - Seto Kaiba Structure Deck",
+      "price": "CHF 16.90"
+    },
+    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-deutsch": {
+      "badges": [
+        "Neu",
+        "Vorbestellung"
+      ],
+      "digest": "b477847695aaf246",
+      "first_seen": "2026-12-09T11:29:50Z",
+      "languages": [
+        "Deutsch"
+      ],
+      "last_checked": "2026-12-09T11:29:50Z",
+      "message_id": "1580184688956285079",
+      "name": "YGO - Yugi Muto Structure Deck",
+      "price": "CHF 16.90"
+    },
+    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-englisch": {
+      "badges": [
+        "Neu",
+        "Vorbestellung"
+      ],
+      "digest": "77c5be5630330def",
+      "first_seen": "2026-12-09T11:30:01Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-09T11:30:01Z",
+      "message_id": "1580184732140830743",
+      "name": "YGO - Yugi Muto Structure Deck",
+      "price": "CHF 16.90"
     },
     "https://www.twomoons.ch/yu-gi-oh-display-booster-box-deutsch": {
       "badges": [
