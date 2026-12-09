@@ -5756,6 +5756,7 @@
     "https://www.twomoons.ch/topps-marvel-cinema-chrome-2025-hobby-box-hobby-box",
     "https://www.twomoons.ch/topps-marvel-comics-chrome-2026-value-box",
     "https://www.twomoons.ch/topps-marvel-the-collector-2025-hobby-box-hobby-box",
+    "https://www.twomoons.ch/topps-midnight-football-2026",
     "https://www.twomoons.ch/topps-nba-chrome-updates-2025-2026-value-box",
     "https://www.twomoons.ch/topps-nfl-flagship-football-2026-hobby-box",
     "https://www.twomoons.ch/topps-nfl-flagship-football-2026-jumbo-box",
@@ -6737,9 +6738,10 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-08T13:17:06Z",
+  "last_run": "2026-12-09T00:10:39Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
+    "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
     "https://www.twomoons.ch/2026-topps-universe-wwe-hobby-box",
     "https://www.twomoons.ch/2026-topps-universe-wwe-mega-box",
     "https://www.twomoons.ch/2026-topps-universe-wwe-value-box",
@@ -7034,6 +7036,7 @@
     "https://www.twomoons.ch/topps-heritage-football-2026-mega-box",
     "https://www.twomoons.ch/topps-heritage-football-2026-value-box",
     "https://www.twomoons.ch/topps-holiday-football-2026-mega-box",
+    "https://www.twomoons.ch/topps-midnight-football-2026",
     "https://www.twomoons.ch/topps-museum-uefa-club-competitions-2025-26-hobby-box",
     "https://www.twomoons.ch/topps-nfl-flagship-football-2026-hobby-box",
     "https://www.twomoons.ch/topps-premier-league-flagship-2026-2027-value-box",
@@ -7042,6 +7045,7 @@
     "https://www.twomoons.ch/topps-star-wars-chrome-2026-hobby-box",
     "https://www.twomoons.ch/topps-star-wars-chrome-2026-value-box",
     "https://www.twomoons.ch/topps-star-wars-chrome-galaxy-2026-hobby-box",
+    "https://www.twomoons.ch/topps-ucc-merlin-2025-26",
     "https://www.twomoons.ch/topps-ufc-stadium-club-2026-hobby-box",
     "https://www.twomoons.ch/torchic-flemmli",
     "https://www.twomoons.ch/traege",
@@ -7284,6 +7288,18 @@
       "name": "Star Wars: Unlimited - Icons 2027",
       "price": "CHF 39.90"
     },
+    "https://www.twomoons.ch/topps-midnight-football-2026": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "16c25136ba7ef460",
+      "first_seen": "2026-12-09T00:10:37Z",
+      "languages": [],
+      "last_checked": "2026-12-09T00:10:37Z",
+      "message_id": "1580013688755191859",
+      "name": "Topps Midnight Football 2026 Hobby Box",
+      "price": "CHF 599.90"
+    },
     "https://www.twomoons.ch/ultimate-guard-arkhive-400-xenoskin-magic-the-gathering-star-trek-shuttlecraft-galileo-star-trek-shuttlecraft-galileo": {
       "badges": [
         "Neu"
@@ -7295,18 +7311,6 @@
       "message_id": "1572963216953311436",
       "name": "Ultimate Guard Arkhive 400+ Xenoskin Magic: The Gathering | Star Trek - Shuttlecraft Galileo",
       "price": "CHF 39.90"
-    },
-    "https://www.twomoons.ch/ultimate-guard-omnihive-500-xenoskin-magic-the-gathering-star-trek-enterprise-magelan-enterprise-magelan": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "4e29d0d198e9938b",
-      "first_seen": "2026-11-18T21:59:11Z",
-      "languages": [],
-      "last_checked": "2026-11-18T21:59:11Z",
-      "message_id": "1572732925844131935",
-      "name": "Ultimate Guard Omnihive 500+ Xenoskin Magic: The Gathering | Star Trek - Enterprise & Magelan",
-      "price": "CHF 59.90"
     },
     "https://www.twomoons.ch/yu-gi-oh-display-booster-box-deutsch": {
       "badges": [
