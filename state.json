@@ -3101,6 +3101,7 @@
     "https://www.twomoons.ch/lorcana-deckbox-tiana",
     "https://www.twomoons.ch/lorcana-deckbox-tink-tink",
     "https://www.twomoons.ch/lorcana-infinity",
+    "https://www.twomoons.ch/lorcana-into-the-inkdark",
     "https://www.twomoons.ch/lorcana-into-the-inklands-booster-box-deutsch",
     "https://www.twomoons.ch/lorcana-into-the-inklands-booster-box-englisch",
     "https://www.twomoons.ch/lorcana-into-the-inklands-booster-deutsch",
@@ -5752,6 +5753,7 @@
     "https://www.twomoons.ch/topps-flagship-basketball-2026-2027-hanger-box",
     "https://www.twomoons.ch/topps-flagship-basketball-2026-2027-hobby-box",
     "https://www.twomoons.ch/topps-forever-fc-barcelona-2025-26-hobby-box-hobby-box",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27",
     "https://www.twomoons.ch/topps-liverpool-fokus-2025-2026-deck-box",
     "https://www.twomoons.ch/topps-marvel-cinema-chrome-2025-hobby-box-hobby-box",
     "https://www.twomoons.ch/topps-marvel-comics-chrome-2026-value-box",
@@ -6742,7 +6744,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-10T03:08:49Z",
+  "last_run": "2026-12-10T18:19:31Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -6881,6 +6883,7 @@
     "https://www.twomoons.ch/larvitar",
     "https://www.twomoons.ch/lifesize-pikachu-plush",
     "https://www.twomoons.ch/limited-pack-world-championship-2026-display-10-packs-ygo-englisch",
+    "https://www.twomoons.ch/lorcana-into-the-inkdark",
     "https://www.twomoons.ch/lorcana-playmat-coco",
     "https://www.twomoons.ch/lorcana-playmat-lilo-stitch",
     "https://www.twomoons.ch/m6-storm-emeralda-booster-box-chinesisch",
@@ -7041,6 +7044,7 @@
     "https://www.twomoons.ch/topps-heritage-football-2026-mega-box",
     "https://www.twomoons.ch/topps-heritage-football-2026-value-box",
     "https://www.twomoons.ch/topps-holiday-football-2026-mega-box",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27",
     "https://www.twomoons.ch/topps-midnight-football-2026",
     "https://www.twomoons.ch/topps-museum-uefa-club-competitions-2025-26-hobby-box",
     "https://www.twomoons.ch/topps-nfl-flagship-football-2026-hobby-box",
@@ -7110,6 +7114,20 @@
       "name": "Gift of the Rift Bundle",
       "price": "CHF 129.90"
     },
+    "https://www.twomoons.ch/lorcana-into-the-inkdark": {
+      "badges": [
+        "Vorbestellung"
+      ],
+      "digest": "089e773753b70fc5",
+      "first_seen": "2026-12-10T18:19:27Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-10T18:19:27Z",
+      "message_id": "1580650160113983509",
+      "name": "Lorcana Display",
+      "price": "CHF 119.90"
+    },
     "https://www.twomoons.ch/m7-aura-seeker": {
       "badges": [],
       "digest": "467e0bb56f235675",
@@ -7135,20 +7153,6 @@
       "message_id": "1577145533275836498",
       "name": "Magic: The Gathering Star Trek Beam Me Up Bundle",
       "price": "CHF 99.90"
-    },
-    "https://www.twomoons.ch/me06-delta-reign-etb-englisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "6019e6d4ecffdebd",
-      "first_seen": "2026-11-23T12:51:34Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-11-23T12:51:34Z",
-      "message_id": "1574407051000549507",
-      "name": "ME06 Delta Reign",
-      "price": "CHF 79.90"
     },
     "https://www.twomoons.ch/mega-greninja-ex-league-battle-deck-englisch": {
       "badges": [
@@ -7232,18 +7236,6 @@
       "name": "Sportzoo Brack Super League 2026/2027 Series 1",
       "price": "CHF 44.90"
     },
-    "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-hobby-box": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "0c2d0bac258b8efa",
-      "first_seen": "2026-11-24T21:15:12Z",
-      "languages": [],
-      "last_checked": "2026-11-24T21:15:12Z",
-      "message_id": "1574896171267129486",
-      "name": "Sportzoo Brack Super League 2026/2027 Series 1",
-      "price": "CHF 89.90"
-    },
     "https://www.twomoons.ch/star-wars-unlimited-icons-2027-starterpack-englisch": {
       "badges": [
         "Neu"
@@ -7257,6 +7249,18 @@
       "message_id": "1574896203752284262",
       "name": "Star Wars: Unlimited - Icons 2027",
       "price": "CHF 39.90"
+    },
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "cdd3054b64fa58a0",
+      "first_seen": "2026-12-10T18:19:22Z",
+      "languages": [],
+      "last_checked": "2026-12-10T18:19:22Z",
+      "message_id": "1580650098466226198",
+      "name": "Topps Hoops Basketball 2026-27 Value Box",
+      "price": "CHF 34.90"
     },
     "https://www.twomoons.ch/topps-midnight-football-2026": {
       "badges": [
