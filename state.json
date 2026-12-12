@@ -3342,6 +3342,8 @@
     "https://www.twomoons.ch/mantine-mantax",
     "https://www.twomoons.ch/mantis-deutsch",
     "https://www.twomoons.ch/mantis-warriors-green-18ml-mantis-warriors-green",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-game-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-game-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch",
     "https://www.twomoons.ch/maractus-maracamba",
     "https://www.twomoons.ch/march-of-the-machine-booster-box-collector-deutsch",
     "https://www.twomoons.ch/march-of-the-machine-booster-box-collector-englisch",
@@ -3732,6 +3734,7 @@
     "https://www.twomoons.ch/naruto-mythos",
     "https://www.twomoons.ch/naruto-mythos-tcg-konoha-shido-first-set-2nd-edition-booster-englisch",
     "https://www.twomoons.ch/naruto-mythos-tcg-konoha-shido-first-set-2nd-edition-display-englisch",
+    "https://www.twomoons.ch/national-league-2026-27-series-1",
     "https://www.twomoons.ch/nazdreg-yellow-18ml-nazdreg-yellow",
     "https://www.twomoons.ch/nebel-der-sagen-booster",
     "https://www.twomoons.ch/necromunda",
@@ -6744,7 +6747,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-11T09:44:50Z",
+  "last_run": "2026-12-12T03:25:16Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -6759,6 +6762,7 @@
     "https://www.twomoons.ch/30th-celebration-booster-deutsch-30-jahre-booster-deutsch",
     "https://www.twomoons.ch/30th-celebration-coin-set-coin-set-chinesisch",
     "https://www.twomoons.ch/30th-celebration-display-booster-box-chinesisch",
+    "https://www.twomoons.ch/30th-celebration-ditto-premium-collection-premium-collection-franzoesisch",
     "https://www.twomoons.ch/30th-celebration-espeon-deluxe-card-set-espeon-deluxe-card-set-chinesisch",
     "https://www.twomoons.ch/30th-celebration-etb-italienisch",
     "https://www.twomoons.ch/30th-celebration-japanese-booster-box-japanisch",
@@ -6907,6 +6911,8 @@
     "https://www.twomoons.ch/magnificent-maestros-tuck-box-englisch",
     "https://www.twomoons.ch/magnificent-monsters",
     "https://www.twomoons.ch/mampfaxo-munchlax",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-game-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-game-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch",
     "https://www.twomoons.ch/marill",
     "https://www.twomoons.ch/marshtomp-moorabbel",
     "https://www.twomoons.ch/mastery-pack-assassin",
@@ -6930,6 +6936,7 @@
     "https://www.twomoons.ch/mudkip-hydropi",
     "https://www.twomoons.ch/nachtara",
     "https://www.twomoons.ch/naganadel-agoyon",
+    "https://www.twomoons.ch/national-league-2026-27-series-1",
     "https://www.twomoons.ch/necrozma-dawn-wings-necrozma-morgenschwingen",
     "https://www.twomoons.ch/nidorino",
     "https://www.twomoons.ch/nuzleaf-blanas",
@@ -7154,6 +7161,34 @@
       "name": "Magic: The Gathering Star Trek Beam Me Up Bundle",
       "price": "CHF 99.90"
     },
+    "https://www.twomoons.ch/manyc-cards-collectible-card-game-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch": {
+      "badges": [
+        "Vorbestellung"
+      ],
+      "digest": "4731572ce89d8046",
+      "first_seen": "2026-12-12T03:25:05Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-12T03:25:05Z",
+      "message_id": "1581149861519163464",
+      "name": "Manyc Cards Collectible Card Game - Legendary Pack Display (10Pcs) - Haikyu!! (The Soaring Beginning)",
+      "price": "CHF 29.90"
+    },
+    "https://www.twomoons.ch/manyc-cards-collectible-card-game-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch": {
+      "badges": [
+        "Vorbestellung"
+      ],
+      "digest": "71321e445213ce80",
+      "first_seen": "2026-12-12T03:25:11Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-12T03:25:11Z",
+      "message_id": "1581149885690937345",
+      "name": "Manyc Cards Collectible Card Game - Shining Pack Display (20Pcs) - Haikyu!! (The Soaring Beginning)",
+      "price": "CHF 34.90"
+    },
     "https://www.twomoons.ch/mega-greninja-ex-league-battle-deck-englisch": {
       "badges": [
         "Neu"
@@ -7167,6 +7202,19 @@
       "message_id": "1575596605250343065",
       "name": "Mega Greninja ex League Battle Deck",
       "price": "CHF 44.90"
+    },
+    "https://www.twomoons.ch/national-league-2026-27-series-1": {
+      "badges": [
+        "Neu",
+        "Vorbestellung"
+      ],
+      "digest": "18c2673776d04d57",
+      "first_seen": "2026-12-12T03:25:00Z",
+      "languages": [],
+      "last_checked": "2026-12-12T03:25:00Z",
+      "message_id": "1581149835422212167",
+      "name": "National League 2026/27 Series 1 Starter Pack",
+      "price": "CHF 24.90"
     },
     "https://www.twomoons.ch/one-piece-heroines-gift-collection-gc2026-englisch": {
       "badges": [
@@ -7235,20 +7283,6 @@
       "message_id": "1579849267743555695",
       "name": "Sportzoo Brack Super League 2026/2027 Series 1",
       "price": "CHF 44.90"
-    },
-    "https://www.twomoons.ch/star-wars-unlimited-icons-2027-starterpack-englisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "91a1f486fcf05969",
-      "first_seen": "2026-11-24T21:15:17Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-11-24T21:15:17Z",
-      "message_id": "1574896203752284262",
-      "name": "Star Wars: Unlimited - Icons 2027",
-      "price": "CHF 39.90"
     },
     "https://www.twomoons.ch/topps-hoops-basketball-2026-27": {
       "badges": [
@@ -7334,21 +7368,6 @@
       "name": "YGO - Yugi Muto Structure Deck",
       "price": "CHF 16.90"
     },
-    "https://www.twomoons.ch/yu-gi-oh-display-booster-box-deutsch": {
-      "badges": [
-        "Neu",
-        "Vorbestellung"
-      ],
-      "digest": "15c6c6d08de7ca43",
-      "first_seen": "2026-11-24T21:15:30Z",
-      "languages": [
-        "Deutsch"
-      ],
-      "last_checked": "2026-11-24T21:15:30Z",
-      "message_id": "1574896256105316418",
-      "name": "Yu-Gi-Oh Display",
-      "price": "CHF 69.90"
-    },
     "https://www.twomoons.ch/yu-gi-oh-display-glorious-victors-booster-box-deutsch": {
       "badges": [
         "Neu"
@@ -7362,21 +7381,6 @@
       "message_id": "1578852807623184505",
       "name": "Yu-Gi-Oh Display Glorious Victors",
       "price": "CHF 54.90"
-    },
-    "https://www.twomoons.ch/yu-gi-oh-display-glorious-victors-booster-box-englisch": {
-      "badges": [
-        "Neu",
-        "Vorbestellung"
-      ],
-      "digest": "d759c9b7dda2566a",
-      "first_seen": "2026-11-24T21:15:24Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-11-24T21:15:24Z",
-      "message_id": "1574896226917159013",
-      "name": "Yu-Gi-Oh Display Glorious Victors",
-      "price": "CHF 69.90"
     }
   },
   "version": 1
