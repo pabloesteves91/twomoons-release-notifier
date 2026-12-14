@@ -3344,6 +3344,8 @@
     "https://www.twomoons.ch/mantis-warriors-green-18ml-mantis-warriors-green",
     "https://www.twomoons.ch/manyc-cards-collectible-card-game-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch",
     "https://www.twomoons.ch/manyc-cards-collectible-card-game-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch",
     "https://www.twomoons.ch/maractus-maracamba",
     "https://www.twomoons.ch/march-of-the-machine-booster-box-collector-deutsch",
     "https://www.twomoons.ch/march-of-the-machine-booster-box-collector-englisch",
@@ -6747,7 +6749,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-14T00:57:51Z",
+  "last_run": "2026-12-14T15:42:00Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -6862,6 +6864,7 @@
     "https://www.twomoons.ch/fuecoco-krokel",
     "https://www.twomoons.ch/fuegro",
     "https://www.twomoons.ch/galagladi",
+    "https://www.twomoons.ch/gamegenic-mtg-reality-fracture-liliana-devoted-healer-liliana-callous-necromancer-shiny-playmat-liliana-devoted-healer-liliana-callous-necromancer",
     "https://www.twomoons.ch/garchomp-knakrack",
     "https://www.twomoons.ch/gengar",
     "https://www.twomoons.ch/ghost-pikachu",
@@ -6913,6 +6916,8 @@
     "https://www.twomoons.ch/mampfaxo-munchlax",
     "https://www.twomoons.ch/manyc-cards-collectible-card-game-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch",
     "https://www.twomoons.ch/manyc-cards-collectible-card-game-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch",
+    "https://www.twomoons.ch/manyc-cards-collectible-card-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch",
     "https://www.twomoons.ch/marill",
     "https://www.twomoons.ch/marshtomp-moorabbel",
     "https://www.twomoons.ch/mastery-pack-assassin",
@@ -7021,6 +7026,7 @@
     "https://www.twomoons.ch/star-wars-unlimited-prime-game-mat-jar-jar-binks-jar-jar-binks",
     "https://www.twomoons.ch/star-wars-unlimited-zip-up-album-the-chieftain-a-kobe-the-chieftain-a-kobe",
     "https://www.twomoons.ch/star-wars-unlimited-zip-up-album-the-first-legion-teebo-the-first-legion-teebo",
+    "https://www.twomoons.ch/stonefall",
     "https://www.twomoons.ch/stufful-velursi",
     "https://www.twomoons.ch/sword-shield-astral-radiance",
     "https://www.twomoons.ch/tatsugiri-nigiragi",
@@ -7189,19 +7195,33 @@
       "name": "Manyc Cards Collectible Card Game - Shining Pack Display (20Pcs) - Haikyu!! (The Soaring Beginning)",
       "price": "CHF 34.90"
     },
-    "https://www.twomoons.ch/mega-greninja-ex-league-battle-deck-englisch": {
+    "https://www.twomoons.ch/manyc-cards-collectible-card-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch": {
       "badges": [
-        "Neu"
+        "Vorbestellung"
       ],
-      "digest": "c4d43095c8e05371",
-      "first_seen": "2026-11-26T19:38:26Z",
+      "digest": "a265bd1e5011320b",
+      "first_seen": "2026-12-14T15:41:50Z",
       "languages": [
         "Englisch"
       ],
-      "last_checked": "2026-11-26T19:38:26Z",
-      "message_id": "1575596605250343065",
-      "name": "Mega Greninja ex League Battle Deck",
-      "price": "CHF 44.90"
+      "last_checked": "2026-12-14T15:41:50Z",
+      "message_id": "1582060036882956450",
+      "name": "Manyc Cards Collectible Card - Legendary Pack Display (10Pcs) - Haikyu!! (The Soaring Beginning)",
+      "price": "CHF 29.90"
+    },
+    "https://www.twomoons.ch/manyc-cards-collectible-card-shining-pack-display-20pcs-haikyu-the-soaring-beginning-booster-box-shining-pack-englisch": {
+      "badges": [
+        "Vorbestellung"
+      ],
+      "digest": "509f5261dcad7d24",
+      "first_seen": "2026-12-14T15:41:56Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-14T15:41:56Z",
+      "message_id": "1582060068877377566",
+      "name": "Manyc Cards Collectible Card - Shining Pack Display (20Pcs) - Haikyu!! (The Soaring Beginning)",
+      "price": "CHF 34.90"
     },
     "https://www.twomoons.ch/national-league-2026-27-series-1": {
       "badges": [
@@ -7229,20 +7249,6 @@
       "message_id": "1575850493303857193",
       "name": "One Piece Heroines Gift Collection GC2026",
       "price": "CHF 69.90"
-    },
-    "https://www.twomoons.ch/op18-the-dominance-of-god": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "86ee5e996665c254",
-      "first_seen": "2026-11-26T19:38:31Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-11-26T19:38:31Z",
-      "message_id": "1575596628197507163",
-      "name": "OP18 The Dominance of God",
-      "price": "CHF 159.90"
     },
     "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-englisch": {
       "badges": [
