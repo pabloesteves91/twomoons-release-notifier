@@ -3737,6 +3737,9 @@
     "https://www.twomoons.ch/naruto-mythos-tcg-konoha-shido-first-set-2nd-edition-booster-englisch",
     "https://www.twomoons.ch/naruto-mythos-tcg-konoha-shido-first-set-2nd-edition-display-englisch",
     "https://www.twomoons.ch/national-league-2026-27-series-1",
+    "https://www.twomoons.ch/national-league-2026-27-series-1-blaster-box-blaster-box",
+    "https://www.twomoons.ch/national-league-2026-27-series-1-retail-box-retail-box",
+    "https://www.twomoons.ch/national-league-2026-27-series-1-starter-pack-starterpack",
     "https://www.twomoons.ch/nazdreg-yellow-18ml-nazdreg-yellow",
     "https://www.twomoons.ch/nebel-der-sagen-booster",
     "https://www.twomoons.ch/necromunda",
@@ -3950,6 +3953,7 @@
     "https://www.twomoons.ch/one-piece-sleeves-trafalgar-d.-law-6",
     "https://www.twomoons.ch/one-piece-sleeves-violett",
     "https://www.twomoons.ch/one-piece-sleeves-yamato-15",
+    "https://www.twomoons.ch/one-piece-starter-decks",
     "https://www.twomoons.ch/one-piece-store-treasure-cup-march-2026",
     "https://www.twomoons.ch/one-piece-swiss-pirate-cup-twomoons",
     "https://www.twomoons.ch/one-piece-tcg-extra-grand-battle",
@@ -6749,7 +6753,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-15T12:41:50Z",
+  "last_run": "2026-12-16T06:35:30Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -6942,12 +6946,16 @@
     "https://www.twomoons.ch/nachtara",
     "https://www.twomoons.ch/naganadel-agoyon",
     "https://www.twomoons.ch/national-league-2026-27-series-1",
+    "https://www.twomoons.ch/national-league-2026-27-series-1-blaster-box-blaster-box",
+    "https://www.twomoons.ch/national-league-2026-27-series-1-retail-box-retail-box",
+    "https://www.twomoons.ch/national-league-2026-27-series-1-starter-pack-starterpack",
     "https://www.twomoons.ch/necrozma-dawn-wings-necrozma-morgenschwingen",
     "https://www.twomoons.ch/nidorino",
     "https://www.twomoons.ch/nuzleaf-blanas",
     "https://www.twomoons.ch/one-piece-card-game-japanese-3rd-anniversary-set-japanisch",
     "https://www.twomoons.ch/one-piece-card-game-premium-card-collection-live-action-edition-vol.-2-englisch-strawhat-crew",
     "https://www.twomoons.ch/one-piece-heroines-gift-collection-gc2026-englisch",
+    "https://www.twomoons.ch/one-piece-starter-decks",
     "https://www.twomoons.ch/onepiece-illustration-box",
     "https://www.twomoons.ch/op17-booster-box-booster-box-japanisch",
     "https://www.twomoons.ch/op17-the-worlds-strongest-warriors-case-japanisch",
@@ -7115,18 +7123,6 @@
     "https://www.twomoons.ch/zeitloses-abenteuer-johto-schluesselanhaenger-johto"
   ],
   "products": {
-    "https://www.twomoons.ch/gift-of-the-rift-bundle": {
-      "badges": [],
-      "digest": "74b3c52ed41f7b9d",
-      "first_seen": "2026-12-03T18:13:39Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-12-03T18:13:39Z",
-      "message_id": "1578111985352966296",
-      "name": "Gift of the Rift Bundle",
-      "price": "CHF 129.90"
-    },
     "https://www.twomoons.ch/lorcana-into-the-inkdark": {
       "badges": [
         "Vorbestellung"
@@ -7140,32 +7136,6 @@
       "message_id": "1580650160113983509",
       "name": "Lorcana Display",
       "price": "CHF 119.90"
-    },
-    "https://www.twomoons.ch/m7-aura-seeker": {
-      "badges": [],
-      "digest": "467e0bb56f235675",
-      "first_seen": "2026-12-03T18:13:46Z",
-      "languages": [
-        "Japanisch"
-      ],
-      "last_checked": "2026-12-03T18:13:46Z",
-      "message_id": "1578112014943781120",
-      "name": "M7 Aura Seeker Booster Box",
-      "price": "CHF 59.90"
-    },
-    "https://www.twomoons.ch/magic-the-gathering-star-trek-beam-me-up-bundle-gift-bundle-englisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "60fdb58439542dbf",
-      "first_seen": "2026-12-01T02:13:22Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-12-01T02:13:22Z",
-      "message_id": "1577145533275836498",
-      "name": "Magic: The Gathering Star Trek Beam Me Up Bundle",
-      "price": "CHF 99.90"
     },
     "https://www.twomoons.ch/manyc-cards-collectible-card-game-legendary-pack-display-10pcs-haikyu-the-soaring-beginning-booster-box-legendary-pack-englisch": {
       "badges": [
@@ -7236,19 +7206,53 @@
       "name": "National League 2026/27 Series 1 Starter Pack",
       "price": "CHF 24.90"
     },
-    "https://www.twomoons.ch/one-piece-heroines-gift-collection-gc2026-englisch": {
+    "https://www.twomoons.ch/national-league-2026-27-series-1-blaster-box-blaster-box": {
       "badges": [
         "Neu"
       ],
-      "digest": "04e3f6cfa44b2ed0",
-      "first_seen": "2026-11-27T12:27:26Z",
+      "digest": "0bfc72b3fae9de1a",
+      "first_seen": "2026-12-16T06:35:12Z",
+      "languages": [],
+      "last_checked": "2026-12-16T06:35:12Z",
+      "message_id": "1582647254261694575",
+      "name": "National League 2026/27 Series 1 Blaster Box",
+      "price": "CHF 39.90"
+    },
+    "https://www.twomoons.ch/national-league-2026-27-series-1-retail-box-retail-box": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "1f9b4d066825a1e3",
+      "first_seen": "2026-12-16T06:35:17Z",
+      "languages": [],
+      "last_checked": "2026-12-16T06:35:17Z",
+      "message_id": "1582647276768329801",
+      "name": "National League 2026/27 Series 1 Retail Box",
+      "price": "CHF 69.90"
+    },
+    "https://www.twomoons.ch/national-league-2026-27-series-1-starter-pack-starterpack": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "b72081117c0c7f7f",
+      "first_seen": "2026-12-16T06:35:06Z",
+      "languages": [],
+      "last_checked": "2026-12-16T06:35:06Z",
+      "message_id": "1582647205066580040",
+      "name": "National League 2026/27 Series 1 Starter Pack",
+      "price": "CHF 24.90"
+    },
+    "https://www.twomoons.ch/one-piece-starter-decks": {
+      "badges": [],
+      "digest": "100b4bee2dff3fea",
+      "first_seen": "2026-12-16T06:35:23Z",
       "languages": [
         "Englisch"
       ],
-      "last_checked": "2026-11-27T12:27:26Z",
-      "message_id": "1575850493303857193",
-      "name": "One Piece Heroines Gift Collection GC2026",
-      "price": "CHF 69.90"
+      "last_checked": "2026-12-16T06:35:23Z",
+      "message_id": "1582647303322468565",
+      "name": "One Piece Starter Deck ST38 Baroque Works",
+      "price": "CHF 19.90"
     },
     "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-englisch": {
       "badges": [
