@@ -3635,6 +3635,8 @@
     "https://www.twomoons.ch/mtg-reality-fracture-prerelease-weinfelden",
     "https://www.twomoons.ch/mtg-reality-fracture-two-headed-giant-prerelease",
     "https://www.twomoons.ch/mtg-secret-lair-fallout-beyond-vault-33-englisch",
+    "https://www.twomoons.ch/mtg-secret-lair-the-balance-of-power-the-balance-of-power-englisch",
+    "https://www.twomoons.ch/mtg-secret-lair-the-deserts-of-arrakis-en-the-deserts-of-arrakis-englisch",
     "https://www.twomoons.ch/mtg-secret-lair-x-sonic-friends-foes-wpn-englisch",
     "https://www.twomoons.ch/mtg-standard-regional",
     "https://www.twomoons.ch/mtg-standard-store-championship",
@@ -5176,6 +5178,7 @@
     "https://www.twomoons.ch/star-wars-unlimited-double-deck-pod-rot-rot",
     "https://www.twomoons.ch/star-wars-unlimited-double-deck-pod-schwarz-schwarz",
     "https://www.twomoons.ch/star-wars-unlimited-double-deck-pod-weiss-weiss",
+    "https://www.twomoons.ch/star-wars-unlimited-icons-2027-booster-box-deutsch",
     "https://www.twomoons.ch/star-wars-unlimited-icons-2027-booster-box-englisch",
     "https://www.twomoons.ch/star-wars-unlimited-icons-2027-starterpack-englisch",
     "https://www.twomoons.ch/star-wars-unlimited-premium-cardport-24-pocket-schwarz",
@@ -6753,7 +6756,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-16T06:35:30Z",
+  "last_run": "2026-12-16T17:59:09Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -6867,6 +6870,7 @@
     "https://www.twomoons.ch/froxy",
     "https://www.twomoons.ch/fuecoco-krokel",
     "https://www.twomoons.ch/fuegro",
+    "https://www.twomoons.ch/funism-pokemon-palmsize-wonders-blind-box-happy-ditto",
     "https://www.twomoons.ch/galagladi",
     "https://www.twomoons.ch/gamegenic-mtg-reality-fracture-liliana-devoted-healer-liliana-callous-necromancer-shiny-playmat-liliana-devoted-healer-liliana-callous-necromancer",
     "https://www.twomoons.ch/garchomp-knakrack",
@@ -6907,6 +6911,7 @@
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-booster-box-japanisch",
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-booster-japanisch",
     "https://www.twomoons.ch/m6a-30th-celebration-japanese-futuristic-box-futuristic-box-japanisch",
+    "https://www.twomoons.ch/m6a-pokemon-30th-anniversary-charizard-figure-set-figure-set-simplified-chinese",
     "https://www.twomoons.ch/m7-aura-seeker",
     "https://www.twomoons.ch/magearna",
     "https://www.twomoons.ch/magic-the-gathering-star-trek-beam-me-up-bundle-gift-bundle-englisch",
@@ -6942,6 +6947,8 @@
     "https://www.twomoons.ch/mimigma",
     "https://www.twomoons.ch/mimikyu",
     "https://www.twomoons.ch/mini-portfolio-2026-fall-englisch",
+    "https://www.twomoons.ch/mtg-secret-lair-the-balance-of-power-the-balance-of-power-englisch",
+    "https://www.twomoons.ch/mtg-secret-lair-the-deserts-of-arrakis-en-the-deserts-of-arrakis-englisch",
     "https://www.twomoons.ch/mudkip-hydropi",
     "https://www.twomoons.ch/nachtara",
     "https://www.twomoons.ch/naganadel-agoyon",
@@ -7028,6 +7035,7 @@
     "https://www.twomoons.ch/stakataka-muramura",
     "https://www.twomoons.ch/star-wars-unlimited-art-deck-pod-homeworlds-darth-vader-darth-vader",
     "https://www.twomoons.ch/star-wars-unlimited-game-mat-xl-death-star-death-star",
+    "https://www.twomoons.ch/star-wars-unlimited-icons-2027-booster-box-deutsch",
     "https://www.twomoons.ch/star-wars-unlimited-icons-2027-booster-box-englisch",
     "https://www.twomoons.ch/star-wars-unlimited-icons-2027-starterpack-englisch",
     "https://www.twomoons.ch/star-wars-unlimited-prime-game-mat-chewbacca-chewbacca",
@@ -7193,6 +7201,36 @@
       "name": "Manyc Cards Collectible Card - Shining Pack Display (20Pcs) - Haikyu!! (The Soaring Beginning)",
       "price": "CHF 34.90"
     },
+    "https://www.twomoons.ch/mtg-secret-lair-the-balance-of-power-the-balance-of-power-englisch": {
+      "badges": [
+        "Neu",
+        "Vorbestellung"
+      ],
+      "digest": "f51906d04f32aca5",
+      "first_seen": "2026-12-16T17:59:00Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-16T17:59:00Z",
+      "message_id": "1582819339411791907",
+      "name": "MTG - Secret Lair: The Balance of Power",
+      "price": "CHF 69.90"
+    },
+    "https://www.twomoons.ch/mtg-secret-lair-the-deserts-of-arrakis-en-the-deserts-of-arrakis-englisch": {
+      "badges": [
+        "Neu",
+        "Vorbestellung"
+      ],
+      "digest": "029cec1a1e4f911e",
+      "first_seen": "2026-12-16T17:59:04Z",
+      "languages": [
+        "Englisch"
+      ],
+      "last_checked": "2026-12-16T17:59:04Z",
+      "message_id": "1582819357094842542",
+      "name": "MTG - Secret Lair: The Deserts of Arrakis - EN",
+      "price": "CHF 69.90"
+    },
     "https://www.twomoons.ch/national-league-2026-27-series-1": {
       "badges": [
         "Neu",
@@ -7254,34 +7292,6 @@
       "name": "One Piece Starter Deck ST38 Baroque Works",
       "price": "CHF 19.90"
     },
-    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-englisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "8be8a05bc62cf682",
-      "first_seen": "2026-12-04T19:08:01Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-12-04T19:08:01Z",
-      "message_id": "1578488057609457674",
-      "name": "OP18 The Dominance of God",
-      "price": "CHF 159.90"
-    },
-    "https://www.twomoons.ch/op18-the-dominance-of-god-booster-box-japanisch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "ddd2723fc07ac771",
-      "first_seen": "2026-12-04T19:07:56Z",
-      "languages": [
-        "Japanisch"
-      ],
-      "last_checked": "2026-12-04T19:07:56Z",
-      "message_id": "1578488024931639480",
-      "name": "OP18 The Dominance of God",
-      "price": "CHF 79.90"
-    },
     "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-blaster-box": {
       "badges": [
         "Neu"
@@ -7293,6 +7303,20 @@
       "message_id": "1579849267743555695",
       "name": "Sportzoo Brack Super League 2026/2027 Series 1",
       "price": "CHF 44.90"
+    },
+    "https://www.twomoons.ch/star-wars-unlimited-icons-2027-booster-box-deutsch": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "256c7c7ffd1e087c",
+      "first_seen": "2026-12-16T17:58:55Z",
+      "languages": [
+        "Deutsch"
+      ],
+      "last_checked": "2026-12-16T17:58:55Z",
+      "message_id": "1582819317500743691",
+      "name": "Star Wars: Unlimited - Icons 2027",
+      "price": "CHF 89.90"
     },
     "https://www.twomoons.ch/topps-hoops-basketball-2026-27": {
       "badges": [
@@ -7377,20 +7401,6 @@
       "message_id": "1580184732140830743",
       "name": "YGO - Yugi Muto Structure Deck",
       "price": "CHF 16.90"
-    },
-    "https://www.twomoons.ch/yu-gi-oh-display-glorious-victors-booster-box-deutsch": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "42e153e9c28f7892",
-      "first_seen": "2026-12-05T19:17:35Z",
-      "languages": [
-        "Deutsch"
-      ],
-      "last_checked": "2026-12-05T19:17:35Z",
-      "message_id": "1578852807623184505",
-      "name": "Yu-Gi-Oh Display Glorious Victors",
-      "price": "CHF 54.90"
     }
   },
   "version": 1
