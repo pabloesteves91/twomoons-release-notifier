@@ -5766,6 +5766,9 @@
     "https://www.twomoons.ch/topps-flagship-basketball-2026-2027-hobby-box",
     "https://www.twomoons.ch/topps-forever-fc-barcelona-2025-26-hobby-box-hobby-box",
     "https://www.twomoons.ch/topps-hoops-basketball-2026-27",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-hobby-box-hobby-box",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-mega-box-mega-box",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-value-box-value-box",
     "https://www.twomoons.ch/topps-liverpool-fokus-2025-2026-deck-box",
     "https://www.twomoons.ch/topps-marvel-cinema-chrome-2025-hobby-box-hobby-box",
     "https://www.twomoons.ch/topps-marvel-comics-chrome-2026-value-box",
@@ -5928,6 +5931,7 @@
     "https://www.twomoons.ch/ultimate-guard-battle-mat-3-starship-91-x-91-cm",
     "https://www.twomoons.ch/ultimate-guard-battle-tiles-1-dark-space-30-x-30-cm-9",
     "https://www.twomoons.ch/ultimate-guard-boulder-100-magic-the-gathering-star-trek-we-are-the-borg-we-are-the-borg",
+    "https://www.twomoons.ch/ultimate-guard-boulder-100-ragnaroek-bifroest-blue-blau",
     "https://www.twomoons.ch/ultimate-guard-card-covers-35pt",
     "https://www.twomoons.ch/ultimate-guard-card-divider-gelb-standard-size",
     "https://www.twomoons.ch/ultimate-guard-card-divider-gruen-standard-size",
@@ -6756,7 +6760,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-18T09:40:32Z",
+  "last_run": "2026-12-18T16:16:53Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -7100,6 +7104,9 @@
     "https://www.twomoons.ch/topps-heritage-football-2026-value-box",
     "https://www.twomoons.ch/topps-holiday-football-2026-mega-box",
     "https://www.twomoons.ch/topps-hoops-basketball-2026-27",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-hobby-box-hobby-box",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-mega-box-mega-box",
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-value-box-value-box",
     "https://www.twomoons.ch/topps-midnight-football-2026",
     "https://www.twomoons.ch/topps-museum-uefa-club-competitions-2025-26-hobby-box",
     "https://www.twomoons.ch/topps-nfl-flagship-football-2026-hobby-box",
@@ -7119,6 +7126,7 @@
     "https://www.twomoons.ch/ultimate-guard-arkhive-400-xenoskin-magic-the-gathering-star-trek-shuttlecraft-galileo-star-trek-shuttlecraft-galileo",
     "https://www.twomoons.ch/ultimate-guard-art-sleeves-magic-the-gathering-reality-fracture-vindictive-triumph-vindictive-triumph",
     "https://www.twomoons.ch/ultimate-guard-boulder-100-magic-the-gathering-star-trek-we-are-the-borg-we-are-the-borg",
+    "https://www.twomoons.ch/ultimate-guard-boulder-100-ragnaroek-bifroest-blue-blau",
     "https://www.twomoons.ch/ultimate-guard-flip-n-tray-133-xenoskin-magic-the-gathering",
     "https://www.twomoons.ch/ultimate-guard-flip-n-tray-133-xenoskin-magic-the-gathering-reality-fracture-way-of-the-mind-sculptor-way-of-the-paradox-way-of-the-mind-sculptor-way-of-the-paradox",
     "https://www.twomoons.ch/ultimate-guard-omnihive-1000-xenoskin-magic-the-gathering",
@@ -7321,18 +7329,6 @@
       "name": "One Piece Starter Deck ST38 Baroque Works",
       "price": "CHF 19.90"
     },
-    "https://www.twomoons.ch/sportzoo-brack-super-league-2026-2027-series-1-blaster-box": {
-      "badges": [
-        "Neu"
-      ],
-      "digest": "5bd6ec03f118e9c3",
-      "first_seen": "2026-12-08T13:17:04Z",
-      "languages": [],
-      "last_checked": "2026-12-08T13:17:04Z",
-      "message_id": "1579849267743555695",
-      "name": "Sportzoo Brack Super League 2026/2027 Series 1",
-      "price": "CHF 44.90"
-    },
     "https://www.twomoons.ch/star-wars-unlimited-icons-2027-booster-box-deutsch": {
       "badges": [
         "Neu"
@@ -7359,32 +7355,53 @@
       "name": "Topps Hoops Basketball 2026-27 Value Box",
       "price": "CHF 34.90"
     },
-    "https://www.twomoons.ch/topps-midnight-football-2026": {
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-hobby-box-hobby-box": {
       "badges": [
         "Neu"
       ],
-      "digest": "16c25136ba7ef460",
-      "first_seen": "2026-12-09T00:10:37Z",
+      "digest": "9e0d04c1773b076d",
+      "first_seen": "2026-12-18T16:16:46Z",
       "languages": [],
-      "last_checked": "2026-12-09T00:10:37Z",
-      "message_id": "1580013688755191859",
-      "name": "Topps Midnight Football 2026 Hobby Box",
-      "price": "CHF 599.90"
+      "last_checked": "2026-12-18T16:16:46Z",
+      "message_id": "1583518389962547294",
+      "name": "Topps Hoops Basketball 2026-27 Hobby Box",
+      "price": "CHF 249.90"
     },
-    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-deutsch": {
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-mega-box-mega-box": {
       "badges": [
-        "Neu",
-        "Vorbestellung"
+        "Neu"
       ],
-      "digest": "22ec316ac44abb1f",
-      "first_seen": "2026-12-09T11:29:45Z",
-      "languages": [
-        "Deutsch"
+      "digest": "62742b514f6ef559",
+      "first_seen": "2026-12-18T16:16:36Z",
+      "languages": [],
+      "last_checked": "2026-12-18T16:16:36Z",
+      "message_id": "1583518344429047910",
+      "name": "Topps Hoops Basketball 2026-27 Mega Box",
+      "price": "CHF 69.90"
+    },
+    "https://www.twomoons.ch/topps-hoops-basketball-2026-27-value-box-value-box": {
+      "badges": [
+        "Neu"
       ],
-      "last_checked": "2026-12-09T11:29:45Z",
-      "message_id": "1580184650335129641",
-      "name": "YGO - Seto Kaiba Structure Deck",
-      "price": "CHF 16.90"
+      "digest": "21d9c8d559727911",
+      "first_seen": "2026-12-18T16:16:41Z",
+      "languages": [],
+      "last_checked": "2026-12-18T16:16:41Z",
+      "message_id": "1583518367212634113",
+      "name": "Topps Hoops Basketball 2026-27 Value Box",
+      "price": "CHF 34.90"
+    },
+    "https://www.twomoons.ch/ultimate-guard-boulder-100-ragnaroek-bifroest-blue-blau": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "f4b3dd5870a8e44a",
+      "first_seen": "2026-12-18T16:16:30Z",
+      "languages": [],
+      "last_checked": "2026-12-18T16:16:30Z",
+      "message_id": "1583518315203133642",
+      "name": "Ultimate Guard Boulder 100+ \"Ragnarök\" - Bifröst Blue",
+      "price": "CHF 11.90"
     },
     "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-englisch": {
       "badges": [
@@ -7399,21 +7416,6 @@
       "last_checked": "2026-12-09T11:29:55Z",
       "message_id": "1580184710800347200",
       "name": "YGO - Seto Kaiba Structure Deck",
-      "price": "CHF 16.90"
-    },
-    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-deutsch": {
-      "badges": [
-        "Neu",
-        "Vorbestellung"
-      ],
-      "digest": "b477847695aaf246",
-      "first_seen": "2026-12-09T11:29:50Z",
-      "languages": [
-        "Deutsch"
-      ],
-      "last_checked": "2026-12-09T11:29:50Z",
-      "message_id": "1580184688956285079",
-      "name": "YGO - Yugi Muto Structure Deck",
       "price": "CHF 16.90"
     },
     "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-englisch": {
