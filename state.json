@@ -5772,6 +5772,7 @@
     "https://www.twomoons.ch/topps-liverpool-fokus-2025-2026-deck-box",
     "https://www.twomoons.ch/topps-marvel-cinema-chrome-2025-hobby-box-hobby-box",
     "https://www.twomoons.ch/topps-marvel-comics-chrome-2026-value-box",
+    "https://www.twomoons.ch/topps-marvel-studios-chrome-2026",
     "https://www.twomoons.ch/topps-marvel-the-collector-2025-hobby-box-hobby-box",
     "https://www.twomoons.ch/topps-midnight-football-2026",
     "https://www.twomoons.ch/topps-nba-chrome-updates-2025-2026-value-box",
@@ -5781,6 +5782,7 @@
     "https://www.twomoons.ch/topps-real-madrid-los-blancos-2025-2026-hobby-box",
     "https://www.twomoons.ch/topps-real-madrid-team-set-25-26-deck-box",
     "https://www.twomoons.ch/topps-stadium-club-chrome-ucl-2025-26-hobby-box",
+    "https://www.twomoons.ch/topps-stadium-club-football-2026",
     "https://www.twomoons.ch/topps-star-wars-chrome-2026-hobby-box",
     "https://www.twomoons.ch/topps-star-wars-chrome-2026-value-box",
     "https://www.twomoons.ch/topps-star-wars-chrome-galaxy-2026-hobby-box",
@@ -6760,7 +6762,7 @@
     "https://www.twomoons.ch/zug-um-zug-weltreise-deutsch",
     "https://www.twomoons.ch/zweilous-duodino"
   ],
-  "last_run": "2026-12-23T10:09:42Z",
+  "last_run": "2026-12-23T17:22:18Z",
   "page_seen": [
     "https://www.twomoons.ch/2026-27-ucc-match-attax-display-box-booster-box",
     "https://www.twomoons.ch/2026-27-ucc-match-attax-starter-pack-starterpack",
@@ -7110,6 +7112,7 @@
     "https://www.twomoons.ch/topps-hoops-basketball-2026-27-hobby-box-hobby-box",
     "https://www.twomoons.ch/topps-hoops-basketball-2026-27-mega-box-mega-box",
     "https://www.twomoons.ch/topps-hoops-basketball-2026-27-value-box-value-box",
+    "https://www.twomoons.ch/topps-marvel-studios-chrome-2026",
     "https://www.twomoons.ch/topps-midnight-football-2026",
     "https://www.twomoons.ch/topps-museum-uefa-club-competitions-2025-26-hobby-box",
     "https://www.twomoons.ch/topps-nfl-flagship-football-2026-hobby-box",
@@ -7117,6 +7120,7 @@
     "https://www.twomoons.ch/topps-stadium-club-basketball-2026-hobby-box",
     "https://www.twomoons.ch/topps-stadium-club-basketball-2026-mega-box",
     "https://www.twomoons.ch/topps-stadium-club-chrome-ucl-2025-26-hobby-box",
+    "https://www.twomoons.ch/topps-stadium-club-football-2026",
     "https://www.twomoons.ch/topps-star-wars-chrome-2026-hobby-box",
     "https://www.twomoons.ch/topps-star-wars-chrome-2026-value-box",
     "https://www.twomoons.ch/topps-star-wars-chrome-galaxy-2026-hobby-box",
@@ -7394,6 +7398,30 @@
       "name": "Topps Hoops Basketball 2026-27 Value Box",
       "price": "CHF 34.90"
     },
+    "https://www.twomoons.ch/topps-marvel-studios-chrome-2026": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "10ae06427b781709",
+      "first_seen": "2026-12-23T17:22:14Z",
+      "languages": [],
+      "last_checked": "2026-12-23T17:22:14Z",
+      "message_id": "1585346803182608395",
+      "name": "Topps Marvel Studios Chrome 2026 Hobby Box",
+      "price": "CHF 449.90"
+    },
+    "https://www.twomoons.ch/topps-stadium-club-football-2026": {
+      "badges": [
+        "Neu"
+      ],
+      "digest": "d6c06730a63c7158",
+      "first_seen": "2026-12-23T17:22:09Z",
+      "languages": [],
+      "last_checked": "2026-12-23T17:22:09Z",
+      "message_id": "1585346773902172291",
+      "name": "Topps Stadium Club Football 2026 Value Box",
+      "price": "CHF 29.90"
+    },
     "https://www.twomoons.ch/ultimate-guard-boulder-100-ragnaroek-bifroest-blue-blau": {
       "badges": [
         "Neu"
@@ -7405,36 +7433,6 @@
       "message_id": "1583518315203133642",
       "name": "Ultimate Guard Boulder 100+ \"Ragnarök\" - Bifröst Blue",
       "price": "CHF 11.90"
-    },
-    "https://www.twomoons.ch/ygo-seto-kaiba-structure-deck-seto-kaiba-englisch": {
-      "badges": [
-        "Neu",
-        "Vorbestellung"
-      ],
-      "digest": "9db1a24325383a85",
-      "first_seen": "2026-12-09T11:29:55Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-12-09T11:29:55Z",
-      "message_id": "1580184710800347200",
-      "name": "YGO - Seto Kaiba Structure Deck",
-      "price": "CHF 16.90"
-    },
-    "https://www.twomoons.ch/ygo-yugi-muto-structure-deck-yugi-muto-englisch": {
-      "badges": [
-        "Neu",
-        "Vorbestellung"
-      ],
-      "digest": "77c5be5630330def",
-      "first_seen": "2026-12-09T11:30:01Z",
-      "languages": [
-        "Englisch"
-      ],
-      "last_checked": "2026-12-09T11:30:01Z",
-      "message_id": "1580184732140830743",
-      "name": "YGO - Yugi Muto Structure Deck",
-      "price": "CHF 16.90"
     }
   },
   "version": 1
